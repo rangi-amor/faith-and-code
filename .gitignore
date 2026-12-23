@@ -1,0 +1,12 @@
+node_modules
+dist
+dev-dist
+_sources
+Gemini_Generated_Image.jpeg
+vite.log
+tsconfig.tsbuildinfo
+*.local
+.DS_Store
+
+.dev.vars
+.wrangler

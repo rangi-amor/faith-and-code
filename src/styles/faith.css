@@ -1,0 +1,596 @@
+/* =========================================================================
+   Faith & Code — Unified Warm Bolivian Altiplano UI & Sub-Module Styles
+   ========================================================================= */
+
+.fc-shell {
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-ui);
+  padding: 18px 16px 44px;
+}
+
+.fc-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Header */
+.fc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 4px 16px;
+}
+
+.fc-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.22rem;
+  font-weight: 650;
+  color: var(--fg);
+  letter-spacing: -0.015em;
+}
+
+.fc-brand-icon {
+  color: var(--muted);
+}
+
+.fc-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fc-gift-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.fc-gift-pill:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+  box-shadow: 0 4px 14px rgba(124, 86, 50, 0.14);
+}
+
+.fc-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.fc-icon-btn:hover {
+  background: var(--surface-2);
+  color: var(--fg);
+}
+
+/* Hero Sajama National Park */
+.fc-hero {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 32px rgba(53, 42, 30, 0.12);
+  background: linear-gradient(180deg, #f3c4dc 0%, #9b95c9 38%, #474d7a 60%, #b58342 82%, #7d5929 100%);
+}
+
+.fc-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.fc-hero-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 25%, rgba(255, 224, 212, 0.85), transparent 55%),
+    linear-gradient(180deg, #f4c2d7 0%, #c8b5e0 34%, #3c4f82 58%, #c7954d 78%, #8f642c 100%);
+}
+
+.fc-hero-actions {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(58, 45, 36, 0.56);
+  backdrop-filter: blur(8px);
+}
+
+.fc-hero-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.fc-hero-actions button:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.fc-hero-card {
+  position: relative;
+  z-index: 2;
+  background: rgba(251, 249, 245, 0.96);
+  color: #352a1e;
+  padding: 24px 36px;
+  border-radius: 18px;
+  text-align: center;
+  max-width: 88%;
+  box-shadow: 0 12px 32px rgba(25, 18, 12, 0.22);
+  backdrop-filter: blur(6px);
+}
+
+:root[data-theme='dark'] .fc-hero-card {
+  background: rgba(28, 25, 22, 0.92);
+  color: #f3ece1;
+}
+
+.fc-hero-card h1 {
+  margin: 0;
+  font-size: clamp(1.32rem, 2.5vw, 1.6rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.fc-hero-card p {
+  margin: 8px 0 0;
+  font-size: 0.96rem;
+  color: #7c6751;
+}
+
+:root[data-theme='dark'] .fc-hero-card p {
+  color: #c2ae96;
+}
+
+/* Inspiration of the Day */
+.fc-inspiration-card {
+  margin-top: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px 26px;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.fc-inspiration-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  border-color: var(--accent);
+}
+
+.fc-inspiration-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fc-inspiration-label {
+  font-size: 0.94rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.fc-mini-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.fc-mini-action:hover {
+  color: var(--fg);
+  border-color: var(--accent);
+}
+
+.fc-inspiration-quote {
+  margin: 12px 0 12px;
+  font-size: clamp(1.22rem, 2.3vw, 1.48rem);
+  font-weight: 700;
+  color: var(--fg);
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+
+.fc-inspiration-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+
+.fc-read-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* 2x3 Module Grid */
+.fc-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 580px) {
+  .fc-hero {
+    height: 290px;
+  }
+  .fc-hero-card {
+    padding: 18px 22px;
+  }
+  .fc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fc-module-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px 24px;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.fc-module-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  border-color: var(--accent);
+}
+
+.fc-module-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.fc-module-icon {
+  color: var(--muted);
+}
+
+.fc-module-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+.fc-module-card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--fg);
+  letter-spacing: -0.01em;
+}
+
+.fc-module-card p {
+  margin: 6px 0 0;
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+
+/* Christmas Special Banner */
+.fc-christmas-banner {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(168, 52, 45, 0.09), rgba(196, 146, 69, 0.14));
+  border: 1px solid rgba(176, 112, 60, 0.28);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.fc-christmas-banner:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.fc-christmas-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.fc-christmas-avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+.fc-christmas-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.fc-christmas-banner-left strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--fg);
+}
+
+.fc-christmas-banner-left p {
+  margin: 3px 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.fc-christmas-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 620px) {
+  .fc-christmas-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Footer */
+.fc-footer {
+  margin-top: 26px;
+  text-align: center;
+}
+
+.fc-footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.92rem;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 999px;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.fc-footer-link:hover {
+  color: var(--fg);
+  background: var(--surface);
+}
+
+/* =========================================================================
+   Shared Sub-Page Layout (Journal, Toolbox, Goals, Academy, Portfolio, Gift)
+   ========================================================================= */
+
+.fc-page-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.fc-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--fg);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.fc-back-btn:hover {
+  border-color: var(--accent);
+  transform: translateX(-2px);
+}
+
+.fc-page-title-wrap h1 {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.fc-page-title-wrap p {
+  margin: 4px 0 0;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+
+.fc-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+}
+
+.fc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--fg);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.fc-btn:hover {
+  border-color: var(--accent);
+}
+
+.fc-btn-primary {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+}
+
+.fc-btn-primary:hover {
+  opacity: 0.92;
+}
+
+.fc-input,
+.fc-textarea,
+.fc-select {
+  width: 100%;
+  padding: 10px 13px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--fg);
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+.fc-textarea {
+  min-height: 96px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.fc-mono {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.fc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.fc-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.fc-tab.active {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+}
+
+.fc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--bg);
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+.fc-progress-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.fc-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.3s ease;
+}
